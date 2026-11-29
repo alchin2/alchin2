@@ -1,13 +1,11 @@
-# Hi, I'm Alex 👋
+# Hi, I'm Alex
 
-I'm currently a 3rd year **Math–CS** student at **UC San Diego** with a minor in Cognitive Science. I'm broadly interested in how humans and machine learning models learn and represent the world.
+Currently studying Math and Computer Science @ UCSD '28 with a minor in Cognitive Science
 
-**Interests:** machine learning theory · optimization · computer vision · computational cognitive science
+**Research.** I study how children and vision models learn to see at the [Visual Learning Lab](https://vislearnlab.org): currently working on representational geometries of contrastive models. I also contribute to the lab's [embedding package](https://github.com/vislearnlab/vllpy).
 
----
+**Engineering.** I build tools people use. [TSS++](https://github.com/alchin2/tssplusplus) is a UCSD course planner with 1,500+ users, and [SafeStreets](https://github.com/kach0w/cal-hacks-ai) won Best Use of Claude at the UC Berkeley AI Hackathon 2026.
 
-Open to **Summer 2027** positions in:
-- **Research / REUs:** computational cognitive science, developmental psychology, computer vision
-- **Industry:** Software Engineering, Machine Learning, or PM Internships
+Open to Summer 2027 research (comp cog sci, developmental psych, computer vision) and SWE, ML, or PM internships.
 
-[Website](https://alowo.dev) · [LinkedIn](https://www.linkedin.com/in/azchin/) · [Email](mailto:azchin@ucsd.edu)
+[alowo.dev](https://alowo.dev) · [LinkedIn](https://www.linkedin.com/in/azchin/) · [Email](mailto:azchin@ucsd.edu)
