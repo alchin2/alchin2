@@ -8,4 +8,4 @@ Currently studying Math and Computer Science @ UCSD '28 with a minor in Cognitiv
 
 Open to Summer 2027 research (comp cog sci, developmental psych, computer vision) and SWE, ML, or PM internships.
 
-[alowo.dev](https://alowo.dev) · [LinkedIn](https://www.linkedin.com/in/azchin/) · [Email](mailto:azchin@ucsd.edu)
+[Website](https://alowo.dev) · [LinkedIn](https://www.linkedin.com/in/azchin/) · [Email](mailto:azchin@ucsd.edu)
